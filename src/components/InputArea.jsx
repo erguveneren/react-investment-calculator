@@ -4,7 +4,7 @@ export default function InputArea({children, onInputChange, inputType, inputValu
             <label>
                 {children}
             </label>
-            <input type="number" required value={inputValue[inputType]} onChange={(e) => onInputChange(inputType,e.target.value)}>
+            <input type="number" required value={inputValue[inputType]} onChange={(e) => onInputChange(inputType,Number(e.target.value))}>
             </input> 
         </div> 
     )

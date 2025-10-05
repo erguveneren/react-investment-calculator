@@ -1,23 +1,6 @@
-import { useState } from "react";
 import InputArea from "./InputArea";
 
-export default function UserInput() {
-
-    const [userInput, setUserInput] = useState({
-        initialInvestment: 0,
-        annualInvestment: 0,
-        expectedReturn: 0,
-        duration: 0
-    })
-
-    function updateUserInput(inputType, updatedValue) {
-        setUserInput((prevUserInput) => {
-            let updatedUserInput = {...prevUserInput};
-            updatedUserInput[inputType] = updatedValue;
-            return updatedUserInput;
-        });
-    }
-
+export default function UserInput({userInput, updateUserInput}) {
 
     return (
         <section id="user-input" > 
